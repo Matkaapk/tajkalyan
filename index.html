@@ -1,0 +1,528 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Kalyan | India's Best Matka Play Application</title>
+    <meta name="description" content="Taj Kalyan - India's Best Matka Play Application">
+    <meta name="theme-color" content="#1F3342">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/jpg" sizes="32x32" href="images/logo-2.jpg">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1425279202457201');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1425279202457201&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+
+    <!-- Tailwind CSS -->
+
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1F3342',
+                        secondary: '#FF6B35',
+                        accent: '#FFD700',
+                        dark: '#0F172A',
+                        'gradient-start': '#667eea',
+                        'gradient-end': '#764ba2'
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' }
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px #667eea, 0 0 10px #667eea, 0 0 15px #667eea' },
+                            '100%': { boxShadow: '0 0 10px #764ba2, 0 0 20px #764ba2, 0 0 30px #764ba2' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="css/all.min.css" rel="stylesheet">
+    <style>
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hero-pattern {
+            background-color: #1F3342;
+            background-image: 
+                radial-gradient(circle at 25px 25px, rgba(255,255,255,0.1) 2px, transparent 0),
+                radial-gradient(circle at 75px 75px, rgba(255,255,255,0.1) 2px, transparent 0);
+            background-size: 100px 100px;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    
+    <!-- Hero Section -->
+    <section class="hero-pattern min-h-screen relative overflow-hidden">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-bounce-slow"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-yellow-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-bounce-slow animation-delay-2000"></div>
+            <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-bounce-slow animation-delay-4000"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-20">
+                
+                <!-- Left Content -->
+                <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                    <div class="mb-8 animate-float ">
+                        <img src="logo-2.jpg" alt="Taj Kalyan Logo" class="rounded-full h-32 mx-auto lg:mx-0 drop-shadow-2xl">
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-bold mb-6 bg-gradient-to-r from-yellow-400 via-red-500 to-pink-500 bg-clip-text text-transparent animate-pulse-slow">
+                        Taj Kalyan
+                    </h1>
+                    
+                    <h2 class="text-2xl lg:text-4xl font-semibold mb-4 text-gray-200">
+    <span class="text-yellow-400">दुनिया का नंबर 1</span> सट्टा एप्लीकेशन
+</h2>
+
+                    
+                    <p class="text-lg lg:text-xl text-gray-300 mb-8 max-w-md mx-auto lg:mx-0">
+                        Play up to <span class="text-yellow-400 font-bold">Lacs Daily</span> with Taj Kalyan - Safe, Secure & Lightning Fast
+                    </p>
+                    
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+
+
+                        <a href="https://tajkalyan.sbs/tajkalyan.apk" class="bg-gradient-to-r from-green-500 to-blue-600 hover:from-green-600 hover:to-blue-700 px-8 py-4 rounded-2xl font-bold text-lg transform hover:scale-105 transition-all duration-300 shadow-2xl animate-glow">
+
+
+                            <i class="fas fa-download mr-2"></i>Download APK
+                        </a>
+                        
+                        <a href="http://wa.me/+919785120214" target="_blank" class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-2xl font-bold text-lg transform hover:scale-105 transition-all duration-300 shadow-xl">
+
+                            <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+
+                        </a>
+                        
+                        <a href="http://wa.me/+919785120214" class="glassmorphism hover:bg-white hover:bg-opacity-20 px-8 py-4 rounded-2xl font-bold text-lg transform hover:scale-105 transition-all duration-300">
+
+                            <i class="fas fa-phone-alt mr-2"></i>Call Now
+
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Content - 3D Cards -->
+                <div class="lg:w-1/2 relative">
+                    <div class="grid grid-cols-2 gap-6 transform perspective-1000">
+                        <div class="glassmorphism p-6 rounded-3xl card-hover">
+                            <div class="text-4xl mb-4 text-yellow-400">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Best Rates</h3>
+                            <p class="text-gray-300">Highest winning rates in market</p>
+                        </div>
+                        
+                        <div class="glassmorphism p-6 rounded-3xl card-hover mt-8">
+                            <div class="text-4xl mb-4 text-green-400">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">100% Safe</h3>
+                            <p class="text-gray-300">Secure transactions guaranteed</p>
+                        </div>
+                        
+                        <div class="glassmorphism p-6 rounded-3xl card-hover">
+                            <div class="text-4xl mb-4 text-blue-400">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Fast Withdrawals</h3>
+                            <p class="text-gray-300">Instant money transfers</p>
+                        </div>
+                        
+                        <div class="glassmorphism p-6 rounded-3xl card-hover mt-8">
+                            <div class="text-4xl mb-4 text-red-400">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">24/7 Support</h3>
+                            <p class="text-gray-300">Always here to help you</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Rates Section -->
+ <section class="py-20 bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-bold mb-4 bg-gradient-to-r from-yellow-400 to-red-500 bg-clip-text text-transparent">
+        Game Rates
+      </h2>
+      <p class="text-xl text-gray-300">Best winning rates in the market</p>
+      <div class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-red-500 mx-auto mt-4 rounded-full"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      <!-- Single Digit -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-yellow-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-one"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Single Digit</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹100</span>
+        </div>
+      </div>
+
+      <!-- Jodi Digit -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-blue-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-two"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Jodi Digit</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹1000</span>
+        </div>
+      </div>
+
+      <!-- Single Pana -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-green-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-three"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Single Pana</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹1600</span>
+        </div>
+      </div>
+
+      <!-- Double Pana -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-purple-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-four"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Double Pana</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹3200</span>
+        </div>
+      </div>
+
+      <!-- Triple Pana -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-pink-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-five"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Triple Pana</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹9000</span>
+        </div>
+      </div>
+
+      <!-- Half Sangam -->
+      <div class="glassmorphism p-8 rounded-3xl text-center card-hover group">
+        <div class="text-6xl mb-6 text-orange-400 group-hover:animate-bounce">
+          <i class="fas fa-dice-six"></i>
+        </div>
+        <h3 class="text-2xl font-bold mb-4">Half Sangam</h3>
+        <div class="flex items-center justify-center space-x-4 text-2xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹15000</span>
+        </div>
+      </div>
+
+      <!-- Full Sangam -->
+      <div class="md:col-span-2 glassmorphism p-8 rounded-3xl text-center card-hover group relative overflow-hidden">
+        <div class="absolute top-4 right-4 bg-gradient-to-r from-yellow-400 to-red-500 text-black px-4 py-2 rounded-full text-sm font-bold animate-pulse">
+          HIGHEST PAYOUT
+        </div>
+        <div class="text-8xl mb-6 text-yellow-400 group-hover:animate-bounce">
+          <i class="fas fa-crown"></i>
+        </div>
+        <h3 class="text-3xl font-bold mb-4">Full Sangam</h3>
+        <div class="flex items-center justify-center space-x-4 text-3xl font-bold">
+          <span class="text-red-400">₹10</span>
+          <i class="fas fa-arrow-right text-yellow-400"></i>
+          <span class="text-green-400">₹100000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- How to Play Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-800 to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+                    How To Play
+                </h2>
+                <p class="text-xl text-gray-300">Get started in 4 simple steps</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center group">
+                    <div class="relative mx-auto w-32 h-32 mb-6">
+                        <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full animate-pulse-slow"></div>
+                        <div class="absolute inset-2 glassmorphism rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-3xl font-bold">1</span>
+                        </div>
+                    </div>
+                    <div class="text-5xl mb-4 text-blue-400 group-hover:animate-bounce">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Download App</h3>
+                    <p class="text-gray-300">Get our app from the official website</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center group">
+                    <div class="relative mx-auto w-32 h-32 mb-6">
+                        <div class="absolute inset-0 bg-gradient-to-r from-green-500 to-blue-600 rounded-full animate-pulse-slow"></div>
+                        <div class="absolute inset-2 glassmorphism rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-3xl font-bold">2</span>
+                        </div>
+                    </div>
+                    <div class="text-5xl mb-4 text-green-400 group-hover:animate-bounce">
+                        <i class="fas fa-sign-in-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Click On Sign In</h3>
+                    <p class="text-gray-300">Create your new account easily</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center group">
+                    <div class="relative mx-auto w-32 h-32 mb-6">
+                        <div class="absolute inset-0 bg-gradient-to-r from-yellow-500 to-red-600 rounded-full animate-pulse-slow"></div>
+                        <div class="absolute inset-2 glassmorphism rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-3xl font-bold">3</span>
+                        </div>
+                    </div>
+                    <div class="text-5xl mb-4 text-yellow-400 group-hover:animate-bounce">
+                        <i class="fas fa-user-lock"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Enter Credentials</h3>
+                    <p class="text-gray-300">Login with your User ID & Password</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="text-center group">
+                    <div class="relative mx-auto w-32 h-32 mb-6">
+                        <div class="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full animate-pulse-slow"></div>
+                        <div class="absolute inset-2 glassmorphism rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-3xl font-bold">4</span>
+                        </div>
+                    </div>
+                    <div class="text-5xl mb-4 text-purple-400 group-hover:animate-bounce">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Select & Play</h3>
+                    <p class="text-gray-300">Choose your game and start playing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+   <section class="py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4 bg-gradient-to-r from-green-400 to-blue-500 bg-clip-text text-transparent">
+                    Frequently Asked Questions
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-green-400 to-blue-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto space-y-6">
+                <!-- FAQ 1 -->
+                <div class="glassmorphism rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between hover:bg-white hover:bg-opacity-10 transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center font-bold">1</div>
+                            <h3 class="text-xl font-semibold">How to add points?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-gray-300">
+                            <p class="mb-4">To add points to your account:</p>
+                            <ol class="list-decimal list-inside space-y-2 ml-4">
+                                <li>Go to your wallet section</li>
+                                <li>Click on "Add Points"</li>
+                                <li>Select your payment method</li>
+                                <li>Enter the amount</li>
+                                <li>Complete the payment</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="glassmorphism rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between hover:bg-white hover:bg-opacity-10 transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-gradient-to-r from-green-500 to-blue-600 rounded-full flex items-center justify-center font-bold">2</div>
+                            <h3 class="text-xl font-semibold">How to withdraw points?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-gray-300">
+                            <p class="mb-4">Taj Kalyan offers a fast and secure withdrawal system:</p>
+                            <ol class="list-decimal list-inside space-y-2 ml-4">
+                                <li>Go to your profile section</li>
+                                <li>Add your preferred payment method (Bank/UPI/Wallet)</li>
+                                <li>Go to withdrawal section</li>
+                                <li>Enter amount and select payment method</li>
+                                <li>Confirm your M-PIN</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="glassmorphism rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between hover:bg-white hover:bg-opacity-10 transition-all duration-300">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-gradient-to-r from-yellow-500 to-red-600 rounded-full flex items-center justify-center font-bold">3</div>
+                            <h3 class="text-xl font-semibold">What are the game rates?</h3>
+                        </div>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+                        <div class="p-6 pt-0 text-gray-300">
+                            <p class="mb-4">Our competitive game rates:</p>
+                            <ul class="space-y-2 ml-4">
+  <li class="flex justify-between"><span>Single Digit:</span> <span class="text-green-400 font-bold">10 - 100</span></li>
+  <li class="flex justify-between"><span>Jodi Digit:</span> <span class="text-green-400 font-bold">10 - 1000</span></li>
+  <li class="flex justify-between"><span>Single Pana:</span> <span class="text-green-400 font-bold">10 - 1600</span></li>
+  <li class="flex justify-between"><span>Double Pana:</span> <span class="text-green-400 font-bold">10 - 3200</span></li>
+  <li class="flex justify-between"><span>Triple Pana:</span> <span class="text-green-400 font-bold">10 - 9000</span></li>
+  <li class="flex justify-between"><span>Half Sangam:</span> <span class="text-green-400 font-bold">10 - 15000</span></li>
+  <li class="flex justify-between"><span>Full Sangam:</span> <span class="text-yellow-400 font-bold">10 - 100000</span></li>
+</ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Support -->
+            <div class="text-center mt-16">
+                <p class="text-xl mb-8 text-gray-300">Still have questions? Contact our support team</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:+919785120214" class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-2xl font-bold text-lg transform hover:scale-105 transition-all duration-300 shadow-xl">
+                        <i class="fas fa-phone-alt mr-2"></i>Call Support
+                    </a>
+                    <a href="https://wa.me/919785120214" target="_blank" class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-2xl font-bold text-lg transform hover:scale-105 transition-all duration-300 shadow-xl">
+                        <i class="fab fa-whatsapp mr-2"></i>WhatsApp Support
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">
+                Copyright 2025 <span class="text-yellow-400 font-bold">Taj Kalyan</span> | All Rights Reserved | 
+                <a href="#" class="text-blue-400 hover:text-blue-300">Privacy Policy</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Fixed Download Button -->
+    <div class="fixed bottom-4 left-1/2 transform -translate-x-1/2 z-50 w-full px-4 sm:px-0 sm:w-auto">
+    <a href="https://tajkalyan.sbs/tajkalyan.apk" class="block text-center bg-gradient-to-r from-green-500 to-blue-600 hover:from-green-600 hover:to-blue-700 px-6 py-3 sm:px-8 sm:py-4 rounded-xl sm:rounded-2xl font-semibold text-base sm:text-lg shadow-xl animate-pulse-slow transform hover:scale-105 transition-all duration-300">
+        <i class="fas fa-download mr-2"></i>Download Taj Kalyan APP
+    </a>
+</div>
+
+
+    <script>
+    function toggleFaq(button) {
+        const faqItem = button.closest('.glassmorphism');
+        const answer = faqItem.querySelector('.faq-answer');
+        const icon = button.querySelector('i');
+
+        // Close all other FAQs
+        document.querySelectorAll('.faq-answer').forEach(el => {
+            if (el !== answer) {
+                el.style.maxHeight = null;
+                el.previousElementSibling.querySelector('i').classList.remove('rotate-180');
+            }
+        });
+
+        // Toggle current one
+        if (answer.style.maxHeight) {
+            answer.style.maxHeight = null;
+            icon.classList.remove('rotate-180');
+        } else {
+            answer.style.maxHeight = answer.scrollHeight + "px";
+            icon.classList.add('rotate-180');
+        }
+    }
+</script>
+</body></html>
